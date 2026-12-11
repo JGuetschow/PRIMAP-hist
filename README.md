@@ -14,6 +14,8 @@ https://www.primap.org/primap-hist/
 
 | Version | Link                                    |
 | :-----: | --------------------------------------- |
+| 2.8     | https://doi.org/10.5281/zenodo.22876287 |
+| 2.7     | https://doi.org/10.5281/zenodo.17090760 |
 | 2.6.1   | https://doi.org/10.5281/zenodo.15016289 |
 | 2.6     | https://doi.org/10.5281/zenodo.13752654 |
 | 2.5.1   | https://doi.org/10.5281/zenodo.10705513 |
